@@ -67,9 +67,6 @@ employee_bytes = b"Jagadesh_Reddy"
 #12. Bytearray
 employee_bytearray = bytearray(b"Jagadesh_Reddy")
 
-
-
-
 print("Employee Name :", employee_name)   
 print("Employee ID :", employee_id)
 print("Employee Salary :", employee_salary)
@@ -80,4 +77,16 @@ print("Employee Details Dictionary:", employee_details)
 print("Employee Certifications :", employee_certifications)
 print("Employee Manager NoneType:", employee_manager)
 print("Employee Complex Number :", employee_complex_number)
+
+################# Operators in Python  ######################
+print("########### Operators in Python ############")
+a=10
+b=3
+
+print("Addition :", a + b)
+print("Subtraction :", a - b)
+print("Multiplication :", a * b)
+print("Division :", a / b)
+print("Floor Division :", a // b)
+print("Modulus :", a % b)
 
