@@ -90,3 +90,14 @@ print("Division :", a / b)
 print("Floor Division :", a // b)
 print("Modulus :", a % b)
 
+################ Comparison operators
+
+print("########### Comparison operators ############")
+
+print("Equal :", a == b)
+print("Not Equal :", a != b)
+print("Greater Than :", a > b)
+print("Less Than :", a < b)
+print("Greater Than or Equal :", a >= b)
+print("Less Than or Equal :", a <= b)
+
